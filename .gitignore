@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Next.js generated output
+.next/
+out/
+.vercel/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs and reports
+*.log
+logs/
+coverage/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+node_modules/
+.next/
+out/
+dist/
+build/
+.env
+.env.local
+.env*.local
+.DS_Store
+*.log
+EOF

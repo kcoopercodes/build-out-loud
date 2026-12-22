@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Build Out Loud mark</title>
+  <desc id="desc">A modular megaphone mark representing building and sharing work out loud.</desc>
+  <g fill="#FFD84D">
+    <path d="M28 88h34l88-50v180l-88-50H28V88Z" />
+    <path d="M62 154h38l-18 70H44l18-70Z" />
+    <path d="M174 74h24v28h-24V74Zm0 40h42v28h-42v-28Zm0 40h24v28h-24v-28Z" />
+  </g>
+</svg>
